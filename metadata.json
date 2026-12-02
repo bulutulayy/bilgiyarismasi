@@ -1,0 +1,6 @@
+{
+  "name": "Bilgi Yarışması Sistemi",
+  "description": "Öğretmenler için belgeden soru çıkarma, soru bankası yönetimi ve yedekleme sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
